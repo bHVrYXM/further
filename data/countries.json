@@ -193,10 +193,14 @@
    "wbName": "American Samoa",
    "region": "East Asia & Pacific",
    "currency": "USD",
-   "ppp": null,
+   "ppp": {
+    "value": 0.903446389799177,
+    "year": "2021",
+    "indicator": "PA.NUS.PRVT.PP"
+   },
    "wbFx": {
     "value": 1,
-    "year": "2025"
+    "year": "2021"
    },
    "fx": {
     "kind": "ecb",
@@ -1291,9 +1295,9 @@
    "region": "Sub-Saharan Africa",
    "currency": "ERN",
    "ppp": {
-    "value": 4.93847894668579,
+    "value": 5.19667768478394,
     "year": "2021",
-    "indicator": "PA.NUS.PPP"
+    "indicator": "PA.NUS.PRVT.PP"
    },
    "wbFx": {
     "value": 15.075,
@@ -1765,10 +1769,14 @@
    "wbName": "Guam",
    "region": "East Asia & Pacific",
    "currency": "USD",
-   "ppp": null,
+   "ppp": {
+    "value": 1.11213398346611,
+    "year": "2021",
+    "indicator": "PA.NUS.PRVT.PP"
+   },
    "wbFx": {
     "value": 1,
-    "year": "2025"
+    "year": "2021"
    },
    "fx": {
     "kind": "ecb",
@@ -2898,10 +2906,14 @@
    "wbName": "Northern Mariana Islands",
    "region": "East Asia & Pacific",
    "currency": "USD",
-   "ppp": null,
+   "ppp": {
+    "value": 0.937482775701845,
+    "year": "2021",
+    "indicator": "PA.NUS.PRVT.PP"
+   },
    "wbFx": {
     "value": 1,
-    "year": "2025"
+    "year": "2021"
    },
    "fx": {
     "kind": "ecb",
@@ -3043,10 +3055,14 @@
    "wbName": "New Caledonia",
    "region": "East Asia & Pacific",
    "currency": "XPF",
-   "ppp": null,
+   "ppp": {
+    "value": 116.089539203239,
+    "year": "2021",
+    "indicator": "PA.NUS.PRVT.PP"
+   },
    "wbFx": {
-    "value": 105.864431541947,
-    "year": "2025"
+    "value": 100.880222566186,
+    "year": "2021"
    },
    "fx": {
     "kind": "ecb",
@@ -3514,10 +3530,14 @@
    "wbName": "French Polynesia",
    "region": "East Asia & Pacific",
    "currency": "XPF",
-   "ppp": null,
+   "ppp": {
+    "value": 101.865636234078,
+    "year": "2021",
+    "indicator": "PA.NUS.PRVT.PP"
+   },
    "wbFx": {
-    "value": 105.864431541947,
-    "year": "2025"
+    "value": 100.880222566186,
+    "year": "2021"
    },
    "fx": {
     "kind": "ecb",
@@ -3835,9 +3855,9 @@
    "region": "Sub-Saharan Africa",
    "currency": "SSP",
    "ppp": {
-    "value": 126.743049621582,
+    "value": 158.052139282227,
     "year": "2021",
-    "indicator": "PA.NUS.PPP"
+    "indicator": "PA.NUS.PRVT.PP"
    },
    "wbFx": {
     "value": 306.354619937276,
@@ -4457,9 +4477,9 @@
    "region": "Latin America & Caribbean",
    "currency": "VES",
    "ppp": {
-    "value": 2.68098258972168e-11,
+    "value": 2.94362664222717e-11,
     "year": "2011",
-    "indicator": "PA.NUS.PPP"
+    "indicator": "PA.NUS.PRVT.PP"
    },
    "wbFx": {
     "value": 4.2893,
@@ -4477,9 +4497,9 @@
    "region": "Latin America & Caribbean",
    "currency": "USD",
    "ppp": {
-    "value": 1.02022969722748,
-    "year": "2017",
-    "indicator": "PA.NUS.PPP"
+    "value": 1.02093863487244,
+    "year": "2021",
+    "indicator": "PA.NUS.PRVT.PP"
    },
    "wbFx": null,
    "fx": {
@@ -4603,9 +4623,9 @@
    "region": "Middle East, North Africa, Afghanistan & Pakistan",
    "currency": "YER",
    "ppp": {
-    "value": 93.6313171386719,
+    "value": 90.3601684570313,
     "year": "2013",
-    "indicator": "PA.NUS.PPP"
+    "indicator": "PA.NUS.PRVT.PP"
    },
    "wbFx": {
     "value": 214.89,
