@@ -2,17 +2,17 @@
  "sources": {
   "PA.NUS.PRVT.PP": {
    "name": "PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)",
-   "lastUpdated": "2026-11-11",
+   "lastUpdated": "2026-12-16",
    "url": "https://data.worldbank.org/indicator/PA.NUS.PRVT.PP"
   },
   "PA.NUS.PPP": {
    "name": "PPP conversion factor, GDP (LCU per international $)",
-   "lastUpdated": "2026-11-11",
+   "lastUpdated": "2026-12-16",
    "url": "https://data.worldbank.org/indicator/PA.NUS.PPP"
   },
   "PA.NUS.FCRF": {
    "name": "Official exchange rate (LCU per US$, period average)",
-   "lastUpdated": "2026-11-11",
+   "lastUpdated": "2026-12-16",
    "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF"
   }
  },
@@ -25,13 +25,13 @@
    "region": "Latin America & Caribbean",
    "currency": "AWG",
    "ppp": {
-    "value": 1.3358003334369,
-    "year": "2024",
+    "value": 1.31161254560247,
+    "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
    "wbFx": {
     "value": 1.79,
-    "year": "2024"
+    "year": "2025"
    },
    "fx": {
     "kind": "ecb",
@@ -108,7 +108,7 @@
    "region": "Europe & Central Asia",
    "currency": "EUR",
    "ppp": {
-    "value": 0.603848577368125,
+    "value": 0.613334046569231,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
@@ -154,7 +154,7 @@
    "region": "Latin America & Caribbean",
    "currency": "ARS",
    "ppp": {
-    "value": 567.297421343424,
+    "value": 568.531957888451,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
@@ -489,7 +489,7 @@
     "indicator": "PA.NUS.PRVT.PP"
    },
    "wbFx": {
-    "value": 1.73592901689708,
+    "value": 1.73581666666666,
     "year": "2025"
    },
    "fx": {
@@ -550,13 +550,13 @@
    "region": "North America",
    "currency": "BMD",
    "ppp": {
-    "value": 1.19812062185577,
-    "year": "2024",
+    "value": 1.18701108920654,
+    "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
    "wbFx": {
     "value": 1,
-    "year": "2024"
+    "year": "2025"
    },
    "fx": {
     "kind": "ecb",
@@ -616,7 +616,7 @@
    "region": "Latin America & Caribbean",
    "currency": "BBD",
    "ppp": {
-    "value": 2.19085217304192,
+    "value": 2.18986561130374,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
@@ -639,7 +639,7 @@
    "region": "East Asia & Pacific",
    "currency": "BND",
    "ppp": {
-    "value": 0.52703824446847,
+    "value": 0.527038244468469,
     "year": "2025",
     "indicator": "PA.NUS.PRVT.PP"
    },
@@ -705,7 +705,7 @@
    "region": "Sub-Saharan Africa",
    "currency": "XAF",
    "ppp": {
-    "value": 259.01465535587,
+    "value": 259.021524371032,
     "year": "2025",
     "indicator": "PA.NUS.PRVT.PP"
    },
@@ -882,7 +882,7 @@
    "region": "Sub-Saharan Africa",
    "currency": "CDF",
    "ppp": {
-    "value": 1124.85430376458,
+    "value": 1147.66084208961,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
@@ -1028,13 +1028,13 @@
    "region": "Latin America & Caribbean",
    "currency": "ANG",
    "ppp": {
-    "value": 1.24831756717631,
-    "year": "2024",
+    "value": 1.23688763181217,
+    "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
    "wbFx": {
     "value": 1.79,
-    "year": "2024"
+    "year": "2025"
    },
    "fx": {
     "kind": "ecb",
@@ -1051,13 +1051,13 @@
    "region": "Latin America & Caribbean",
    "currency": "KYD",
    "ppp": {
-    "value": 0.94261799236714,
-    "year": "2024",
+    "value": 0.928480979942464,
+    "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
    "wbFx": {
     "value": 0.83333,
-    "year": "2024"
+    "year": "2025"
    },
    "fx": {
     "kind": "ecb",
@@ -1447,13 +1447,13 @@
    "region": "Europe & Central Asia",
    "currency": "DKK",
    "ppp": {
-    "value": 6.22980312304618,
-    "year": "2024",
+    "value": 6.26742200299467,
+    "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
    "wbFx": {
-    "value": 6.89448141666666,
-    "year": "2024"
+    "value": 6.62182508333333,
+    "year": "2025"
    },
    "fx": {
     "kind": "ecb",
@@ -1470,7 +1470,7 @@
    "region": "East Asia & Pacific",
    "currency": "USD",
    "ppp": {
-    "value": 0.95865080658499,
+    "value": 0.967586263321182,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
@@ -1615,12 +1615,12 @@
    "region": "Sub-Saharan Africa",
    "currency": "GMD",
    "ppp": {
-    "value": 17.7935316169312,
+    "value": 19.0527739660954,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
    "wbFx": {
-    "value": 71.2893818242692,
+    "value": 71.2874524190093,
     "year": "2025"
    },
    "fx": {
@@ -1658,9 +1658,9 @@
    "region": "Sub-Saharan Africa",
    "currency": "XAF",
    "ppp": {
-    "value": 238.615174467719,
+    "value": 264.666888552898,
     "year": "2025",
-    "indicator": "PA.NUS.PPP"
+    "indicator": "PA.NUS.PRVT.PP"
    },
    "wbFx": {
     "value": 581.928481040339,
@@ -2288,7 +2288,7 @@
    "region": "Latin America & Caribbean",
    "currency": "XCD",
    "ppp": {
-    "value": 1.85174655680503,
+    "value": 1.84629318221985,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
@@ -2417,9 +2417,9 @@
    "region": "Middle East, North Africa, Afghanistan & Pakistan",
    "currency": "LYD",
    "ppp": {
-    "value": 1.7924854497322,
+    "value": 1.83746743512662,
     "year": "2025",
-    "indicator": "PA.NUS.PRVT.PP"
+    "indicator": "PA.NUS.PPP"
    },
    "wbFx": {
     "value": 5.30256666666666,
@@ -2461,7 +2461,7 @@
    "currency": "CHF",
    "ppp": null,
    "wbFx": {
-    "value": 0.831355833333333,
+    "value": 0.831350079365079,
     "year": "2025"
    },
    "fx": {
@@ -2672,7 +2672,7 @@
    "region": "Europe & Central Asia",
    "currency": "MDL",
    "ppp": {
-    "value": 8.77294960538378,
+    "value": 8.77294960538383,
     "year": "2025",
     "indicator": "PA.NUS.PRVT.PP"
    },
@@ -2755,7 +2755,7 @@
    "region": "East Asia & Pacific",
    "currency": "USD",
    "ppp": {
-    "value": 0.946982695755452,
+    "value": 0.94237399835337,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
@@ -2844,7 +2844,7 @@
    "region": "East Asia & Pacific",
    "currency": "MMK",
    "ppp": {
-    "value": 520.106449561224,
+    "value": 538.16877492667,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
@@ -3188,9 +3188,9 @@
    "region": "South Asia",
    "currency": "NPR",
    "ppp": {
-    "value": 35.2703228981617,
+    "value": 33.8982001034302,
     "year": "2025",
-    "indicator": "PA.NUS.PRVT.PP"
+    "indicator": "PA.NUS.PPP"
    },
    "wbFx": {
     "value": 139.115437592695,
@@ -3554,7 +3554,7 @@
    "region": "Middle East, North Africa, Afghanistan & Pakistan",
    "currency": "QAR",
    "ppp": {
-    "value": 2.0482980288714,
+    "value": 2.04725729797674,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
@@ -3663,7 +3663,7 @@
    "region": "Sub-Saharan Africa",
    "currency": "SDG",
    "ppp": {
-    "value": 1175.58773572252,
+    "value": 1175.58773572235,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
@@ -3815,7 +3815,7 @@
    "region": "Sub-Saharan Africa",
    "currency": "SOS",
    "ppp": {
-    "value": 12115.8880855469,
+    "value": 0.405750248556413,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
@@ -3987,7 +3987,7 @@
    "region": "Sub-Saharan Africa",
    "currency": "SZL",
    "ppp": {
-    "value": 5.86563643135325,
+    "value": 6.10322683232043,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
@@ -4010,7 +4010,7 @@
    "region": "Latin America & Caribbean",
    "currency": "ANG",
    "ppp": {
-    "value": 1.36183701233079,
+    "value": 1.36570416578839,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
@@ -4053,7 +4053,7 @@
    "region": "Middle East, North Africa, Afghanistan & Pakistan",
    "currency": "SYP",
    "ppp": {
-    "value": 807.95702765744,
+    "value": 8.07957029733251,
     "year": "2022",
     "indicator": "PA.NUS.PPP"
    },
@@ -4073,13 +4073,13 @@
    "region": "Latin America & Caribbean",
    "currency": "USD",
    "ppp": {
-    "value": 0.986773622391009,
-    "year": "2024",
+    "value": 0.968958958277894,
+    "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
    "wbFx": {
     "value": 1,
-    "year": "2024"
+    "year": "2025"
    },
    "fx": {
     "kind": "ecb",
@@ -4308,7 +4308,7 @@
    "region": "East Asia & Pacific",
    "currency": "AUD",
    "ppp": {
-    "value": 1.38717699395366,
+    "value": 1.5811522228364,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
@@ -4565,7 +4565,7 @@
     "indicator": "PA.NUS.PRVT.PP"
    },
    "wbFx": {
-    "value": 120.324285714285,
+    "value": 120.325,
     "year": "2025"
    },
    "fx": {
@@ -4600,7 +4600,7 @@
    "region": "Europe & Central Asia",
    "currency": "EUR",
    "ppp": {
-    "value": 0.362904088534196,
+    "value": 0.362969557832325,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
@@ -4686,7 +4686,7 @@
    "region": "Sub-Saharan Africa",
    "currency": "ZWG",
    "ppp": {
-    "value": 14.8477864567247,
+    "value": 14.1043205045008,
     "year": "2025",
     "indicator": "PA.NUS.PPP"
    },
